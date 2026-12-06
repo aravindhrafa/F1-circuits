@@ -10,7 +10,7 @@ Original file is located at
 We will use the `fastf1` library to load lap times, telemetry, and session data from the Yas Marina Circuit in Abu Dhabi.
 """
 
-!pip install fastf1 matplotlib pandas seaborn
+# !pip install fastf1 matplotlib pandas seaborn
 
 """### Load Abu Dhabi Grand Prix Data
 Let's load the session data (for example, the 2023 Abu Dhabi Grand Prix Qualifying or Race) and inspect the fastest laps.
@@ -970,3 +970,4 @@ plt.show()
 
 from google.colab import sheets
 sheet = sheets.InteractiveSheet(df=df_sandbox_summary)
+
