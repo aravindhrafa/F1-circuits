@@ -12,9 +12,7 @@ We will use the `fastf1` library to load lap times, telemetry, and session data 
 
 # !pip install fastf1 matplotlib pandas seaborn
 
-"""### Load Abu Dhabi Grand Prix Data
-Let's load the session data (for example, the 2023 Abu Dhabi Grand Prix Qualifying or Race) and inspect the fastest laps.
-"""
+"""### Load Abu Dhabi Grand Prix Data"""
 
 import fastf1
 from fastf1 import plotting
@@ -46,9 +44,7 @@ except Exception as e:
     })
     display(laps.head())
 
-"""### Compare Top Drivers' Laptimes
-Let's filter the data and plot the lap time distribution for the top drivers to start our predictive and analytical exploration.
-"""
+"""### Compare Top Drivers' Laptimes"""
 
 import matplotlib.pyplot as plt
 import networkx as nx
@@ -275,7 +271,7 @@ print("\nNote: A negative R2 is mathematically expected on completely uncorrelat
 print("Once connected to a live F1 API response, the 'RecentPace' and 'TireAge' correlations will yield high accuracy!")
 
 """### 4. Brilliant Physics-Based Analytics and Predictive Modeling
-We simulate realistic Yas Marina track physics (fuel burn-off making the car lighter/faster, and tires degrading/slowing down over time). Then, we train a robust machine learning model to predict lap times.
+
 """
 
 import numpy as np
@@ -362,7 +358,7 @@ plt.grid(True, linestyle=':', alpha=0.6)
 plt.show()
 
 """### 5. Advanced F1 Performance Engineering: Yas Marina Spatial Telemetry
-To simulate and analyze telemetry like an F1 Race Engineer, we will map out the 16 corners of Yas Marina Circuit. We will generate high-frequency ($10\text{ Hz}$) telemetry around the lap, modeling:
+
 1. **Longitudinal and Lateral G-forces** based on braking/cornering forces.
 2. **Throttle and Brake application percentages**.
 3. **Engine Gear selection** matching the corner speed profiles.
@@ -451,7 +447,7 @@ telemetry_df = pd.DataFrame({
 display(telemetry_df.head(10))
 
 """### 6. Interactive Telemetry Analysis: Sector Splits and telemetry telemetry curves
-Let's visualize this F1-grade telemetry profile to inspect the differences in speed, gear sync, throttle applications, and G-force loading across the three telemetry sectors of Yas Marina.
+
 """
 
 fig, axes = plt.subplots(4, 1, figsize=(15, 12), sharex=True)
@@ -493,7 +489,7 @@ plt.tight_layout()
 plt.show()
 
 """### 7. Performance Engineering Digest: Braking & Micro-Sector Analysis
-Below, we write code to automatically detect the circuit's heavy braking zones (where deceleration exceeds a performance threshold, e.g., $1.0\text{ G}$ longitudinal deceleration) and locate the local minimums corresponding to the apexes of major corners (such as Turn 5 Hairpin, Turn 6, and Turn 9).
+
 """
 
 import numpy as np
@@ -593,9 +589,7 @@ for i, row in df_braking_analysis.iterrows():
     print(f" - Dissipated {row['KE Dissipated (%)']}% of car's kinetic energy over {row['Braking Length (m)']} meters.")
     print(f" - Peak deceleration reached {row['Max Decel (G)']} G, shedding {row['Delta V (km/h)']} km/h.")
 
-"""### 7. Performance Engineering Digest: Braking & Micro-Sector Analysis
-Below, we write code to automatically detect the circuit's heavy braking zones (where deceleration exceeds a performance threshold, e.g., $1.5\text{ G}$ longitudinal deceleration) and locate the local minimums corresponding to the apexes of major corners (such as Turn 5 Hairpin, Turn 6, and Turn 9).
-"""
+"""### 7. Performance Engineering Digest: Braking & Micro-Sector Analysis"""
 
 import numpy as np
 import pandas as pd
@@ -645,7 +639,7 @@ plt.legend()
 plt.show()
 
 """### 8. F1 Strategy Engineering: Multi-Strategy Race Simulation
-Here, we build a physical strategy model to evaluate the trade-offs between tire compound degradation rates, fuel burn-off, and pit lane time loss over the full **58 laps** of the Abu Dhabi Grand Prix.
+
 """
 
 import numpy as np
@@ -757,7 +751,7 @@ plt.tight_layout()
 plt.show()
 
 """### 9. Advanced Stochastic Race Strategy Simulator (Monte Carlo Analysis)
-Here we build a robust, high-fidelity simulator that models traffic, stochastic pit stop variability, and Safety Car windows to optimize Max Verstappen's race strategy.
+build a robust, high-fidelity simulator that models traffic, stochastic pit stop variability, and Safety Car windows to optimize Max Verstappen's race strategy.
 """
 
 import numpy as np
